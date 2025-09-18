@@ -1,0 +1,8 @@
+
+body { margin:0; font-family: Arial, sans-serif; }
+header { background:#0b6; color:#043; padding:8px 12px; }
+#map { position: absolute; top:60px; bottom:0; left:320px; right:0; }
+#controls { position: absolute; top:60px; left:0; width:300px; bottom:0; padding:12px; overflow:auto; background:#f7f7f7; border-right:1px solid #ccc; }
+#controls h3 { margin-top:0; }
+#info { margin-top:8px; padding:8px; background:white; border:1px solid #ddd; min-height:40px; }
+button { margin-top:8px; padding:8px 10px; }

@@ -1,0 +1,33 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barangay Hall Evac Center",
+        "info": "Capacity: 200"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.98,
+          14.62
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Elementary School Gym",
+        "info": "Capacity: 400"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0,
+          14.58
+        ]
+      }
+    }
+  ]
+}

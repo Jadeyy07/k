@@ -1,0 +1,36 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Community Disaster Preparedness Portal — Prototype</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-sA+o2w4k1n03gqg7u2w3jv0Y8zv7ZL+7q2R7vJT0f3s=" crossorigin=""/>
+</head>
+<body>
+  <header>
+    <h1>Community Disaster Preparedness Portal (Prototype)</h1>
+  </header>
+  <div id="map"></div>
+  <div id="controls">
+    <h3>Layers</h3>
+    <label><input type="checkbox" id="layer-flood" checked> Typhoon / Flood Zones</label><br>
+    <label><input type="checkbox" id="layer-earthquake" checked> Earthquake Hazard Zones</label><br>
+    <label><input type="checkbox" id="layer-tsunami" checked> Tsunami Inundation Zones</label><br>
+    <label><input type="checkbox" id="layer-shelters" checked> Emergency Shelters</label><br>
+    <label><input type="checkbox" id="layer-routes" checked> Evacuation Routes</label><br>
+    <hr>
+    <h3>Nearest Shelter</h3>
+    <p>Click on the map to pick a location and find the nearest shelter.</p>
+    <div id="info"></div>
+    <button id="download-map">Download GeoJSON Layers</button>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-o9N1j8qgTQ3b6H3a6m8Gz4k5Tf2f7pY9b+v0wX6bM7w=" crossorigin=""></script>
+  <script src="https://cdn.jsdelivr.net/npm/@turf/turf@6/turf.min.js"></script>
+  <script src="/static/js/main.js"></script>
+</body>
+</html>

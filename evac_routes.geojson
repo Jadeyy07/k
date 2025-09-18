@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Evac Route 1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.92,
+            14.57
+          ],
+          [
+            120.98,
+            14.62
+          ],
+          [
+            121.0,
+            14.65
+          ]
+        ]
+      }
+    }
+  ]
+}
