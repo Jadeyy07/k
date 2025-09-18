@@ -1,33 +1,20 @@
-# Community Disaster Preparedness Portal (Prototype)
+# Disaster Preparedness Portal (Designed Prototype)
 
-A minimal, working prototype (Flask + Leaflet) for a disaster preparedness portal that shows:
-- Typhoon flood zones (polygon)
-- Earthquake hazard zones (polygon)
-- Tsunami inundation zones (polygon)
-- Emergency shelters (points)
-- Evacuation routes (lines)
-- Nearest shelter lookup and simple evacuation route visualization
+A Flask + Leaflet prototype for a disaster preparedness portal with a modern UI design.
 
-## How to run locally
+## Features
+- Interactive Leaflet map with styled layers (flood, earthquake, tsunami).
+- Sidebar with layer controls and nearest shelter info.
+- Click map to find the nearest shelter.
+- Warning if evacuation route intersects hazard zones.
+- Responsive design (desktop & mobile).
 
-Requirements:
-- Python 3.8+
-- pip
-
-Steps:
+## Run locally
 ```bash
-# clone repo or download files
-cd disaster-portal
 python -m venv venv
-source venv/bin/activate   # on Windows use `venv\Scripts\activate`
+source venv/bin/activate    # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 python app.py
 ```
 
-Open http://127.0.0.1:5000 in your browser.
-
-This is a prototype. For production consider:
-- Using PostGIS / Postgres for spatial storage
-- GeoServer or TileServer for serving large datasets
-- Authentication & admin interfaces for shelter management
-- Official APIs for live hazard feeds (PAGASA, PHIVOLCS)
+Open: http://127.0.0.1:5000
